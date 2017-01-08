@@ -1,6 +1,6 @@
 # Compiling and Running the Program
 
-I have only tested this on an Ubuntu 16.04 system. Compiling the application is simple.
+Compiling the application is simple.
 
 1. Clone the source code.
 
